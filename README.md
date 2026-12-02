@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=260&text=LONGTYGU%20//%20WORKSPACE&fontSize=52&fontColor=FCEE0A&stroke=00F0FF&strokeWidth=2&animation=fadeIn&color=0:0B0C10,35:1F102E,70:FF003C,100:00F0FF&desc=MAKE%20IT%20WORK%20AND%20WORTH%20%E2%80%A2%20%22JUST%22%20FOR%20ANYTHING&descSize=16&descAlignY=76" alt="Cyberpunk Header" />
+  <img src="./assets/header-banner.gif" alt="LONGTYGU Cyberpunk Banner" width="100%" />
 
   <h1>
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=900&color=00F0FF&center=true&vCenter=true&random=false&width=680&lines=Wake+up%2C+Samurai!+%F0%9F%91%8B+I'm+Longtygu.;%22Just%22+for+anything+%E2%80%94+Make+it+work+%26+worth!;.NET+8+WPF+%E2%80%A2+Offline+AI+%E2%80%A2+Local-First+Apps;Windows+Native+%E2%80%A2+Zero+Cloud+Bloat+%E2%80%A2+Pure+Utility" alt="Typing SVG" />
