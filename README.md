@@ -2,7 +2,7 @@
   <img src="./assets/header-banner.gif" alt="LONGTYGU Cyberpunk Banner" width="100%" />
 
   <h1>
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=900&color=00F0FF&center=true&vCenter=true&random=false&width=680&lines=Wake+up%2C+Samurai!+%F0%9F%91%8B+I'm+Longtygu.;%22Just%22+for+anything+%E2%80%94+Make+it+work+%26+worth!;.NET+8+WPF+%E2%80%A2+Offline+AI+%E2%80%A2+Local-First+Apps;Windows+Native+%E2%80%A2+Zero+Cloud+Bloat+%E2%80%A2+Pure+Utility" alt="Typing SVG" />
+    <img src="./assets/cyber-subtitle.svg" alt="LONGTYGU Blinking Cyberpunk Subtitle" />
   </h1>
 
   <p>
@@ -44,16 +44,27 @@ Independent builder crafting **local-first Windows desktop software**, **100% of
 ## 🧰 // CYBERWARE & TECH STACK
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,py,fastapi,pytorch,sqlite,js,html,css,powershell,git,github,visualstudio,vscode,windows&theme=dark" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,py,fastapi,pytorch,sqlite,js,html,css,powershell&theme=dark" alt="Tech Stack" />
 </p>
 
-**Also working with:** WPF (Fluent Design) · ONNX Runtime · Tesseract 5 LSTM · Pedalboard DSP · Ed25519 P2P · Encrypted DNS (DoH/DoT) · Inno Setup · Win32 API
+**Applied in my projects:** WPF (WPF-UI / Fluent) · CommunityToolkit.Mvvm · EF Core &amp; Dapper · ONNX Runtime · Tesseract 5 OCR · NAudio &amp; Pedalboard DSP · BouncyCastle &amp; Argon2 · MonoTorrent &amp; FluentFTP · LibreHardwareMonitor · Chrome Extension (MV3) · Serilog · Inno Setup
 
 ---
 
 ## 📊 // SYSTEM METRICS
 
 <div align="center">
+  <p>
+    <a href="https://github.com/longtygu?tab=repositories">
+      <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Flongtygu&query=%24.public_repos&label=PUBLIC%20PROJECTS&color=FCEE0A&labelColor=0B0C10&style=for-the-badge&logo=github&logoColor=FCEE0A" alt="Public Projects" />
+    </a>
+    <a href="https://github.com/longtygu?tab=repositories">
+      <img src="https://img.shields.io/github/stars/longtygu?affiliations=OWNER&style=for-the-badge&label=TOTAL%20STARS&color=00F0FF&labelColor=0B0C10&logo=github&logoColor=00F0FF" alt="Total Stars" />
+    </a>
+    <a href="https://github.com/longtygu?tab=followers">
+      <img src="https://img.shields.io/github/followers/longtygu?style=for-the-badge&label=FOLLOWERS&color=FF003C&labelColor=0B0C10&logo=github&logoColor=FF003C" alt="Followers" />
+    </a>
+  </p>
   <a href="https://github.com/longtygu">
     <img src="https://streak-stats.demolab.com?user=longtygu&hide_border=true&background=0B0C10&ring=FCEE0A&fire=FF003C&currStreakNum=FCEE0A&sideNums=00F0FF&currStreakLabel=00F0FF&sideLabels=FF003C&dates=A6ACCD&stroke=FF003C" alt="GitHub Streak Stats" />
   </a>

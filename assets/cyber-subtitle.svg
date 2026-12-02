@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="48" viewBox="0 0 760 48" role="img" aria-label="LONGTYGU Blinking Cyberpunk Subtitle">
+  <defs>
+    <filter id="neon-glow" x="-10%" y="-40%" width="120%" height="180%">
+      <feGaussianBlur stdDeviation="2.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <style>
+      .line {
+        font-family: 'Cascadia Mono', 'Fira Code', 'JetBrains Mono', Consolas, monospace;
+        font-size: 20px;
+        font-weight: 700;
+        letter-spacing: 1.2px;
+        text-anchor: middle;
+        dominant-baseline: middle;
+        opacity: 0;
+        filter: url(#neon-glow);
+      }
+      .c-cyan { fill: #00F0FF; }
+      .c-yellow { fill: #FCEE0A; }
+      .cursor {
+        fill: #FF003C;
+        animation: cursorBlink 0.75s steps(2, start) infinite;
+      }
+
+      /* 4 lines, 12s total cycle (3s each), crisp Cyberpunk neon blink/flicker */
+      .l1 { animation: blinkCycle 12s infinite 0s; }
+      .l2 { animation: blinkCycle 12s infinite 3s; }
+      .l3 { animation: blinkCycle 12s infinite 6s; }
+      .l4 { animation: blinkCycle 12s infinite 9s; }
+
+      @keyframes blinkCycle {
+        0%    { opacity: 0; }
+        1.5%  { opacity: 1; }
+        3%    { opacity: 0.2; }
+        4.5%  { opacity: 1; }
+        11%   { opacity: 1; }
+        12.5% { opacity: 0.35; }
+        14%   { opacity: 1; }
+        21%   { opacity: 1; }
+        22.5% { opacity: 0.25; }
+        24%   { opacity: 0.9; }
+        25%   { opacity: 0; }
+        100%  { opacity: 0; }
+      }
+
+      @keyframes cursorBlink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <text x="380" y="25" class="line c-cyan l1">&gt; WAKE UP, SAMURAI! // I'M LONGTYGU <tspan class="cursor">_</tspan></text>
+  <text x="380" y="25" class="line c-yellow l2">&gt; "JUST" FOR ANYTHING — MAKE IT WORK &amp; WORTH! <tspan class="cursor">_</tspan></text>
+  <text x="380" y="25" class="line c-cyan l3">&gt; .NET 8 WPF • OFFLINE AI • LOCAL-FIRST APPS <tspan class="cursor">_</tspan></text>
+  <text x="380" y="25" class="line c-yellow l4">&gt; ZERO CLOUD BLOAT • PURE WINDOWS UTILITY <tspan class="cursor">_</tspan></text>
+</svg>
