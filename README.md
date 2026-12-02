@@ -33,11 +33,11 @@ Independent builder crafting **local-first Windows desktop software**, **100% of
 
 | Project | Stack | Description |
 |--------|-------|-------------|
-| **[EzCompany](https://github.com/longtygu/EzCompany)** | `C# · .NET 8 WPF · SQLite · OCR` | Local-first Windows enterprise suite with Ed25519 P2P LAN sync, HR/Accounting, 2-pane contract compare & visual PDF editor with offline Vietnamese OCR |
-| **[JustCryptDns](https://github.com/longtygu/JustCryptDns)** | `C# · .NET 8 WPF · Networking` | Encrypted DNS security, driverless DPI bypass, gaming optimization & connection shield for Windows 10/11 (259+ passing tests) |
+| **[JustTheDesk](https://github.com/longtygu/JustTheDesk)** | `Windows · Desktop` | Upcoming Windows desktop workspace project *(in active development)* |
+| **[JustCryptDNS](https://github.com/longtygu/JustCryptDns)** | `C# · .NET 8 WPF · Networking` | Encrypted DNS security, driverless DPI bypass, gaming optimization & connection shield for Windows 10/11 (259+ passing tests) |
 | **[JustDownIt](https://github.com/longtygu/JustDownIt)** | `C# · .NET 8 · Portable` | High-performance, resource-smart Windows 10/11 download manager engineered with a portable-first architecture |
 | **[SRM-by-Longtygu](https://github.com/longtygu/SRM-by-Longtygu)** | `C# · .NET 8 WPF · Win32` | USB-portable software library, 1-click preset deployment, uninstaller, auto-updater & hardware diagnostics toolkit |
-| **[VoiceCraft](https://github.com/longtygu/VoiceCraft)** | `C# · Python · FastAPI · ONNX` | 100% offline multi-engine AI Text-to-Speech (Vietnamese & English), zero-shot voice cloning & real-time DSP studio *(V2 in progress)* |
+| **[EzCompany](https://github.com/longtygu/EzCompany)** | `C# · .NET 8 WPF · SQLite · OCR` | Local-first Windows enterprise suite with Ed25519 P2P LAN sync, HR/Accounting, 2-pane contract compare & visual PDF editor with offline Vietnamese OCR |
 
 ---
 
