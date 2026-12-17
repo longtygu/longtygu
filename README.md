@@ -31,13 +31,16 @@ Independent builder crafting **local-first Windows desktop software**, **100% of
 
 ## 🚀 // FEATURED PROJECTS
 
-| Project | Stack | Description |
-|--------|-------|-------------|
-| **[JustTheDesk](https://github.com/longtygu/JustTheDesk)** | `Windows · Desktop` | Upcoming Windows desktop workspace project *(in active development)* |
-| **[JustCryptDNS](https://github.com/longtygu/JustCryptDns)** | `C# · .NET 8 WPF · Networking` | Encrypted DNS security, driverless DPI bypass, gaming optimization & connection shield for Windows 10/11 (259+ passing tests) |
-| **[JustDownIt](https://github.com/longtygu/JustDownIt)** | `C# · .NET 8 · Portable` | High-performance, resource-smart Windows 10/11 download manager engineered with a portable-first architecture |
-| **[SRM-by-Longtygu](https://github.com/longtygu/SRM-by-Longtygu)** | `C# · .NET 8 WPF · Win32` | USB-portable software library, 1-click preset deployment, uninstaller, auto-updater & hardware diagnostics toolkit |
-| **[EzCompany](https://github.com/longtygu/EzCompany)** | `C# · .NET 8 WPF · SQLite · OCR` | Local-first Windows enterprise suite with Ed25519 P2P LAN sync, HR/Accounting, 2-pane contract compare & visual PDF editor with offline Vietnamese OCR |
+| Project | Status | Stack | Description |
+|--------|--------|-------|-------------|
+| **[JustTheDesk](https://github.com/longtygu/JustTheDesk)** | 🚧 `Coming Soon` | `Windows · Desktop` | Upcoming Windows desktop workspace project *(in active development)* |
+| **[JustDownIt_V2_Rust](https://github.com/longtygu/JustDownIt_V2_Rust)** | 🟢 `Active · v1.0.0` | `Rust · Cross-Platform` | High-speed cross-platform download manager rewritten in Pure Rust for Windows, Linux & macOS |
+| **[JustCryptDNS](https://github.com/longtygu/JustCryptDns)** | 🟢 `Active · v1.9.2` | `C# · .NET 8 WPF · Networking` | Encrypted DNS security, driverless DPI bypass, gaming optimization & connection shield for Windows 10/11 |
+| **[JustDownIt](https://github.com/longtygu/JustDownIt)** | 🟡 `Stable V1 · v0.3.1` | `C# · .NET 8 · Portable` | High-performance, resource-smart Windows 10/11 download manager *(V2 now in Rust)* |
+| **[EzCompany](https://github.com/longtygu/EzCompany)** | 🟢 `Active · v0.8.0` | `C# · .NET 8 WPF · SQLite · OCR` | Local-first Windows enterprise suite with Ed25519 P2P LAN sync, HR/Accounting, 2-pane contract compare & visual PDF editor with offline Vietnamese OCR |
+| **[SRM-by-Longtygu](https://github.com/longtygu/SRM-by-Longtygu)** | 🔴 `Archived · v1.0.4` | `C# · .NET 8 WPF · Win32` | USB-portable software library, 1-click preset deployment & hardware diagnostics toolkit *(replaced by upcoming JustPackageUsb)* |
+| **[VoiceCraft](https://github.com/longtygu/VoiceCraft)** | 🟠 `Discontinued · v1.0.6` | `C# · Python · FastAPI · ONNX` | 100% offline multi-engine AI Text-to-Speech (Vietnamese & English), zero-shot voice cloning & real-time DSP studio |
+| **[apple-design-skill](https://github.com/longtygu/apple-design-skill)** | 🔀 `Fork` | `JS · Python · Agent Skill` | Cross-platform UI/UX design reviewer skill grounded in Apple Human Interface Guidelines (HIG) |
 
 ---
 
